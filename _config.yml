@@ -1,0 +1,8 @@
+title: 葡萄酒品鑑與選購指南
+description: 精選白酒目錄與風味分類
+theme: minima  # GitHub Pages 內建質感主題
+
+collections:
+  wines:
+    output: true
+    permalink: /wines/:path/
