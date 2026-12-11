@@ -11,16 +11,7 @@ title: 白酒品鑑指南主頁
 
 #### 🔹 微甜 / 酸甜平衡型 (Off-Dry)
 {% for wine in site.wines %}
-  {% if wine.sweetness contains "微甜" %}
-  - [**{{ wine.title }}**]({{ wine.url | relative_url }}) — {{ wine.country }} {{ wine.region }}（酸度：{{ wine.acidity }}）
-  {% endif %}
-{% endfor %}
-
-#### 🔹 極乾 / 清爽型 (Dry)
-{% for wine in site.wines %}
-  {% if wine.sweetness contains "乾型" or wine.sweetness contains "不甜" %}
-  - [**{{ wine.title }}**]({{ wine.url | relative_url }}) — {{ wine.country }} {{ wine.region }}
-  {% endif %}
+* [**{{ wine.title }}**]({{ wine.url | relative_url }}) — {{ wine.country }} {{ wine.region }}
 {% endfor %}
 
 ---
@@ -29,7 +20,7 @@ title: 白酒品鑑指南主頁
 
 #### 適合搭海鮮與生魚片
 {% for wine in site.wines %}
-  {% if wine.food_pairings contains "海鮮與生魚片" %}
-  - [**{{ wine.title }}**]({{ wine.url | relative_url }})
-  {% endif %}
+{% if wine.food_pairings %}
+* [**{{ wine.title }}**]({{ wine.url | relative_url }})（搭餐：{{ wine.food_pairings | join: "、" }}）
+{% endif %}
 {% endfor %}
