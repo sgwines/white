@@ -22,9 +22,9 @@ title: 白酒品鑑指南主頁
 ### 🦪 依搭餐建議分類
 
 #### 適合搭海鮮與生魚片
-{% assign all_wines = site.wines | default: site.pages %}
-{% for wine in all_wines %}
-{% if wine.food_pairings contains "海鮮" %}
+{% for wine in site.wines %}
+{% assign food_str = wine.food_pairings | join: " " %}
+{% if food_str contains "海鮮" %}
 * [**{{ wine.title }}**]({{ wine.url | relative_url }})
 {% endif %}
 {% endfor %}
