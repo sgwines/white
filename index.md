@@ -5,6 +5,9 @@ title: 白酒品鑑指南主頁
 
 # 🍾 精選白酒目錄
 
+### ✨ 精選酒款頁
+* [**Fritz Haag Riesling QbA 2023**]({{ "/fritz-haag-riesling-qba-2023.html" | relative_url }}) — 德國 Mosel 微甜麗絲玲
+
 ---
 
 ### 🥂 依甜度與風格分類
