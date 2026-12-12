@@ -1,12 +1,10 @@
-title: 葡萄酒品鑑與選購指南
-description: 精選白酒目錄與風味分類
-theme: minima
+title: SG Wines 品鑑與選購指南
+description: 精選葡萄酒目錄與風格分類
 
-# ⚠️ 關鍵修復：指定專案子路徑，CSS 樣式才能正確載入
-baseurl: "/white"
+baseurl: "/wines"          # 👈 配合儲存庫改名為 wines
 url: "https://sgwines.github.io"
 
 collections:
   wines:
     output: true
-    permalink: /wines/:path/
+    permalink: /:path/     # 👈 關鍵修改：去掉多餘的 /wines/，網址就不會重複了！
