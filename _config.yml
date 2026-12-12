@@ -1,10 +1,12 @@
 title: SG Wines 品鑑與選購指南
 description: 精選葡萄酒目錄與風格分類
 
-baseurl: "/wines"          # 👈 配合儲存庫改名為 wines
+# 1. 這裡要改成新專案名字 /wines
+baseurl: "/wines"
 url: "https://sgwines.github.io"
 
 collections:
   wines:
     output: true
-    permalink: /:path/     # 👈 關鍵修改：去掉多餘的 /wines/，網址就不會重複了！
+    # 2. 這裡改成 /:path/，就不會出現重複的 /wines/wines/ 了！
+    permalink: /:path/
