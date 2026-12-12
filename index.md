@@ -16,7 +16,12 @@ title: 白酒品鑑指南主頁
 * [**{{ wine.title }}**]({{ wine.url | relative_url }}) — {{ wine.country }} {{ wine.region }}
 {% endif %}
 {% endfor %}
-
+#### 🔹 極乾 / 清爽型 (Dry)
+{% for wine in site.wines %}
+{% if wine.sweetness contains "乾型" %}
+* [**{{ wine.title }}**]({{ wine.url | relative_url }}) — {{ wine.country }} {{ wine.region }}
+{% endif %}
+{% endfor %}
 ---
 
 ### 🦪 依搭餐建議分類
